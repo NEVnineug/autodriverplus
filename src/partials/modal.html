@@ -1,0 +1,16 @@
+<dialog class="modal" id="lead-modal" aria-labelledby="lead-modal-title" data-modal>
+  <div class="modal__box">
+    <button class="modal__close" type="button" aria-label="Закрити" data-modal-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="modal__head">
+      <p class="eyebrow">Запис на навчання</p>
+      <h2 class="modal__title" id="lead-modal-title">Залиште контакти — ми передзвонимо</h2>
+      <p class="modal__lead">Адміністратор зв'яжеться з вами в робочий час, відповість на питання та запише на зручний курс.</p>
+    </div>
+    {{> lead-form id="modal"}}
+    <div class="modal__alt">
+      <span>Або одразу:</span>
+      <a href="tel:+380681490057" data-track="call"><svg aria-hidden="true"><use href="#i-phone"/></svg>068 149 00 57</a>
+      <a href="viber://chat?number=%2B380681490057" data-track="viber"><svg aria-hidden="true"><use href="#i-viber"/></svg>Viber</a>
+    </div>
+  </div>
+</dialog>

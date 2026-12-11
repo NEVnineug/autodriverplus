@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+{{#if noindex}}<meta name="robots" content="noindex, follow">{{/if}}
+<meta name="theme-color" content="#1E0C7A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:site_name" content="Автошкола «Автодрайвер Плюс»">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="https://autodriverplus.if.ua/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{root}}favicon.ico" sizes="48x48">
+<link rel="icon" href="{{root}}assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="{{root}}assets/img/apple-touch-icon.png">
+<link rel="manifest" href="{{root}}site.webmanifest">
+<link rel="preload" href="{{root}}assets/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{root}}assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+{{#if preload}}<link rel="preload" as="image" href="{{root}}assets/img/{{preload}}-840.webp" imagesrcset="{{root}}assets/img/{{preload}}-560.webp 560w, {{root}}assets/img/{{preload}}-840.webp 840w, {{root}}assets/img/{{preload}}-1200.webp 1200w" imagesizes="(min-width: 1000px) 46vw, 100vw" fetchpriority="high">{{/if}}
+<link rel="stylesheet" href="{{root}}assets/css/main.css">
+<script>document.documentElement.classList.add('js')</script>
+<!-- Google Tag Manager (збережено з попередньої версії сайту) -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WB2WT8P');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DrivingSchool",
+  "@id": "https://autodriverplus.if.ua/#school",
+  "name": "Автошкола «Автодрайвер Плюс»",
+  "alternateName": ["Автодрайвер +", "Автодрайвер Плюс"],
+  "url": "https://autodriverplus.if.ua/",
+  "logo": "https://autodriverplus.if.ua/assets/img/logo.png",
+  "image": "https://autodriverplus.if.ua/assets/img/og-image.jpg",
+  "description": "Автошкола в Івано-Франківську: навчання на категорії A, B, C. Онлайн та офлайн теорія, авто з АКПП та МКПП, власний автомайданчик, поетапна оплата.",
+  "telephone": ["+380681490057", "+380996443234"],
+  "address": {"@type": "PostalAddress", "streetAddress": "вул. Павла Тичини, 43Б", "addressLocality": "Івано-Франківськ", "addressCountry": "UA"},
+  "department": [
+    {"@type": "DrivingSchool", "name": "Автошкола «Автодрайвер Плюс» — вул. Василя Стуса, 38", "telephone": "+380681490057", "address": {"@type": "PostalAddress", "streetAddress": "вул. Василя Стуса, 38", "addressLocality": "Івано-Франківськ", "addressCountry": "UA"}},
+    {"@type": "DrivingSchool", "name": "Автошкола «Автодрайвер Плюс» — вул. Осипа Сорохтея, 41А", "telephone": "+380681490057", "address": {"@type": "PostalAddress", "streetAddress": "вул. Осипа Сорохтея, 41А", "addressLocality": "Івано-Франківськ", "addressCountry": "UA"}}
+  ],
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "18:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:00", "closes": "17:00"}
+  ],
+  "areaServed": "Івано-Франківськ",
+  "sameAs": ["https://instagram.com/avtodriver_plus", "https://www.facebook.com/profile.php?id=100090794671283"]
+}
+</script>
+</head>
+<body class="page-{{page}}">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WB2WT8P" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+{{> icons}}
+<a class="skip-link" href="#main">Перейти до основного вмісту</a>
+{{> header}}
+<main id="main">
+{{content}}
+</main>
+{{> footer}}
+{{> modal}}
+<div class="mbar" aria-label="Швидкий зв'язок">
+  <a class="mbar__btn" href="tel:+380681490057" data-track="call"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Дзвінок</span></a>
+  <a class="mbar__btn" href="viber://chat?number=%2B380681490057" data-track="viber"><svg aria-hidden="true"><use href="#i-viber"/></svg><span>Viber</span></a>
+  <button class="mbar__btn mbar__btn--primary" type="button" data-lead>Записатися</button>
+</div>
+<script src="{{root}}assets/js/config.js"></script>
+<script src="{{root}}assets/js/main.js" defer></script>
+</body>
+</html>

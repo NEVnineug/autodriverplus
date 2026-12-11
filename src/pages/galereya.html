@@ -1,0 +1,38 @@
+<!--{
+  "title": "Фотогалерея автошколи «Автодрайвер Плюс» — автопарк, команда, класи",
+  "description": "Фото автошколи «Автодрайвер Плюс» в Івано-Франківську: навчальні автомобілі та вантажівка, інструктори та викладачі, навчальні класи та власний автомайданчик.",
+  "path": "galereya/",
+  "page": "gallery",
+  "nav": "gallery",
+  "priority": "0.6"
+}-->
+<section class="page-hero page-hero--simple" aria-labelledby="page-title">
+  <div class="container">
+    <nav aria-label="Навігаційний ланцюжок"><ol class="crumbs"><li><a href="{{root}}">Головна</a></li><li aria-current="page">Галерея</li></ol></nav>
+    <h1 class="page-hero__title" id="page-title">Фотогалерея <span class="hl">автошколи</span></h1>
+    <p class="page-hero__lead">Навчальні авто, наша команда, класи та автомайданчик — подивіться, де ви будете вчитися.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 0" aria-label="Фото">
+  <div class="container">
+    <div class="tabs" data-tabs>
+      <div class="tabs__list" role="tablist" aria-label="Розділи галереї">
+        <button class="tabs__tab" role="tab" type="button" id="tab-park" data-hash="avtopark" aria-controls="panel-park" aria-selected="true">Автопарк<small>31</small></button>
+        <button class="tabs__tab" role="tab" type="button" id="tab-team" data-hash="komanda" aria-controls="panel-team" aria-selected="false" tabindex="-1">Команда<small>31</small></button>
+        <button class="tabs__tab" role="tab" type="button" id="tab-school" data-hash="shkola" aria-controls="panel-school" aria-selected="false" tabindex="-1">Школа<small>23</small></button>
+      </div>
+      <div class="tabs__panel" role="tabpanel" id="panel-park" aria-labelledby="tab-park" tabindex="0">
+        <ul class="g-grid"><x-gallery section="avtopark" group="park"></ul>
+      </div>
+      <div class="tabs__panel" role="tabpanel" id="panel-team" aria-labelledby="tab-team" tabindex="0" hidden>
+        <ul class="g-grid"><x-gallery section="komand" group="team"></ul>
+      </div>
+      <div class="tabs__panel" role="tabpanel" id="panel-school" aria-labelledby="tab-school" tabindex="0" hidden>
+        <ul class="g-grid"><x-gallery section="shkola" group="school"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{> contact-section}}

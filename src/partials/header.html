@@ -1,0 +1,49 @@
+<div class="topbar">
+  <div class="container topbar__inner">
+    <a class="topbar__item" href="{{root}}kontakty/"><svg aria-hidden="true"><use href="#i-pin"/></svg>3 офіси в Івано-Франківську + власний автомайданчик</a>
+    <span class="topbar__item"><svg aria-hidden="true"><use href="#i-clock"/></svg>Пн–Чт 9:00–18:00 · Пт 9:00–17:00</span>
+    <span class="topbar__spacer"></span>
+    <a class="topbar__item" href="tel:+380996443234" data-track="call">099 644 32 34</a>
+    <a class="topbar__icon" href="https://instagram.com/avtodriver_plus" target="_blank" rel="noopener" aria-label="Instagram автошколи"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a>
+    <a class="topbar__icon" href="https://www.facebook.com/profile.php?id=100090794671283" target="_blank" rel="noopener" aria-label="Facebook автошколи"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a>
+  </div>
+</div>
+<header class="header" data-header>
+  <div class="container header__inner">
+    <a class="logo" href="{{root}}" aria-label="Автошкола «Автодрайвер Плюс» — на головну">
+      <img src="{{root}}assets/img/logo.webp" width="600" height="172" alt="Автодрайвер Плюс Group">
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Головне меню" data-nav>
+      <ul class="nav__list">
+        <li class="nav__item nav__item--sub" data-sub>
+          <button class="nav__link nav__toggle" type="button" aria-expanded="false" aria-controls="nav-courses">Курси<svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+          <div class="nav__sub" id="nav-courses">
+            <a class="nav__course" href="{{root}}kategoriya-a/" {{nav_a}}><span class="nav__letter">A</span><span><b>Категорія A</b><small>Мотоцикл · теорія 4 500 грн</small></span></a>
+            <a class="nav__course" href="{{root}}kategoriya-b/" {{nav_b}}><span class="nav__letter">B</span><span><b>Категорія B</b><small>Легковий авто · теорія 5 500 грн</small></span></a>
+            <a class="nav__course" href="{{root}}kategoriya-c/" {{nav_c}}><span class="nav__letter">C</span><span><b>Категорія C</b><small>Вантажний авто · теорія 6 000 грн</small></span></a>
+            <a class="nav__all" href="{{root}}#ceny">Усі категорії та ціни<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </li>
+        <li class="nav__item"><a class="nav__link" href="{{root}}#ceny">Ціни</a></li>
+        <li class="nav__item"><a class="nav__link" href="{{root}}#navchannya">Як навчаємось</a></li>
+        <li class="nav__item"><a class="nav__link" href="{{root}}#pro-shkolu">Про школу</a></li>
+        <li class="nav__item"><a class="nav__link" href="{{root}}galereya/" {{nav_gallery}}>Галерея</a></li>
+        <li class="nav__item"><a class="nav__link" href="{{root}}kontakty/" {{nav_contacts}}>Контакти</a></li>
+      </ul>
+      <div class="nav__mobile-extra">
+        <a class="nav__phone" href="tel:+380681490057" data-track="call"><svg aria-hidden="true"><use href="#i-phone"/></svg>068 149 00 57</a>
+        <a class="nav__phone" href="tel:+380996443234" data-track="call"><svg aria-hidden="true"><use href="#i-phone"/></svg>099 644 32 34</a>
+        <p class="nav__hours">Пн–Чт 9:00–18:00 · Пт 9:00–17:00<br>Обідня перерва 13:00–14:00</p>
+        <button class="btn btn--primary btn--block" type="button" data-lead>Записатися на навчання<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </nav>
+    <div class="header__actions">
+      <a class="header__phone" href="tel:+380681490057" data-track="call">
+        <span class="header__phone-icon"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+        <span class="header__phone-text"><b>068 149 00 57</b><small>Дзвоніть, підкажемо</small></span>
+      </a>
+      <button class="btn btn--primary header__cta" type="button" data-lead>Записатися</button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Відкрити меню" data-burger><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>

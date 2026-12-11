@@ -1,0 +1,29 @@
+<form class="lead-form" data-lead-form data-form-id="{{id}}" action="#" method="post" novalidate>
+  <div class="lead-form__fields">
+    <div class="field">
+      <label class="field__label" for="{{id}}-name">Ваше ім'я</label>
+      <input class="field__input" id="{{id}}-name" name="name" type="text" autocomplete="given-name" placeholder="Як до вас звертатися?" required maxlength="60">
+      <p class="field__error" id="{{id}}-name-err">Вкажіть, будь ласка, ім'я</p>
+    </div>
+    <div class="field">
+      <label class="field__label" for="{{id}}-phone">Номер телефону</label>
+      <input class="field__input" id="{{id}}-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+38 (0__) ___-__-__" required>
+      <p class="field__error" id="{{id}}-phone-err">Вкажіть номер у форматі +38 (0XX) XXX-XX-XX</p>
+    </div>
+    <fieldset class="chips">
+      <legend class="field__label">Категорія навчання</legend>
+      <div class="chips__list">
+        <label class="chip"><input type="radio" name="category" value="A" {{#if cat=A}}checked{{/if}}><span>A</span></label>
+        <label class="chip"><input type="radio" name="category" value="B" {{#if cat=B}}checked{{/if}}><span>B</span></label>
+        <label class="chip"><input type="radio" name="category" value="C" {{#if cat=C}}checked{{/if}}><span>C</span></label>
+        <label class="chip"><input type="radio" name="category" value="A+B"><span>A + B</span></label>
+        <label class="chip"><input type="radio" name="category" value="B+C"><span>B + C</span></label>
+        <label class="chip chip--wide"><input type="radio" name="category" value="Ще не визначився"><span>Ще не визначився</span></label>
+      </div>
+    </fieldset>
+  </div>
+  <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button class="btn btn--primary btn--lg btn--block" type="submit"><span>Записатися на навчання</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  <p class="form-note"><svg aria-hidden="true"><use href="#i-lock"/></svg>Гарантуємо 100% конфіденційність ваших даних. <a href="{{root}}polityka-konfidentsiinosti/">Політика конфіденційності</a></p>
+  <div class="form-result" role="status" aria-live="polite" tabindex="-1" hidden></div>
+</form>
